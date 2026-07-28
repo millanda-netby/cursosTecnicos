@@ -1,4 +1,4 @@
-// POO - Programación Orientada a Objetos
+/* // POO - Programación Orientada a Objetos
 // La programación orientada a objetos (POO) es un paradigma de programación que se basa en el concepto de "objetos". Un objeto es una entidad que combina datos y comportamientos relacionados. En JavaScript, los objetos se pueden crear utilizando funciones constructoras o la sintaxis de clases.
 
 // Es una serie de normas de realizar las cosas de una manera más organizada y estructurada, permitiendo crear programas más complejos y mantenibles.
@@ -40,6 +40,35 @@ console.log(persona2);
 var persona3 = new Persona();
 persona3.nombre = "Juan Perez";
 persona3.edad = 30;
-console.log(persona3);
+console.log(persona3); */
+
+function Planta(nombre, color, tipo, altura, peso) {
+    this.nombre = nombre;
+    this.color = color;
+    this.tipo = tipo;
+    this.altura = altura;
+    this.peso = peso;
+}
 
 // Objetos
+
+var planta = {
+    nombre: "Cactus",
+    color: "Verde",
+    tipo: "Planta de interior",
+    altura: 1.75,
+    peso: 70,
+
+    escribeInformacion: function(estado) {
+        console.log("Nombre: " + this.nombre);
+        console.log("Color: " + this.color);
+        console.log("Tipo: " + this.tipo);
+        console.log("Altura: " + this.altura);
+        console.log("Peso: " + this.peso);
+        console.log("Estado: " + estado);
+    }
+};
+
+console.log(planta);
+console.log(planta.nombre);
+planta.escribeInformacion("Regada");
