@@ -9,16 +9,38 @@
 <body>
 
     <div>
+        <h1> Mi Formulario </h1>
+        <form action="procesar.php" method="post">
 
-        <h1> Trabjaando con DOM y JavaScript </h1>
-        
-        <div class="texto">1.- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div>
+           <div class="input-group">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required><br><br>
+            </div>
+            <div class="input-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+            </div>
+            <div class="input-group">
+                <label for="colorFavorito">Marca esta opción si tienes un color favorito</label>
+                <input type="checkbox" id="colorFavorito" name="colorFavorito" required><br><br>
+            </div>
 
-        <p class="texto" id="segundo">2.- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Excepteur sint </p>
+            <p class="disable">Seleccione su color favorito</p>
 
-        <p class="texto">3.- Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nemo aut est repellendus ad corrupti odio inventore beatae quam, nesciunt provident vitae sequi placeat laboriosam distinctio et eligendi! Sit, non perferendis. </p>
+            <div class="input-group radio-buttons disabled">
+                <input type="radio" id="rojo" name="color" value="rojo" required>
+                <label for="rojo">Rojo</label><br>
+                <input type="radio" id="verde" name="color" value="verde">
+                <label for="verde">Verde</label><br>
+                <input type="radio" id="azul" name="color" value="azul">
+                <label for="azul">Azul</label><br><br>
+            </div>
 
-        <span class="boton" id="boton">Bóton</span>
+            <input type="submit" value="Enviar">
+        </form>
+
+        <span id="boton" class="boton">Saludar</span>
+        <span id="boton2" class="boton">Eliminar escuchador</span>
 
     </div>
 
@@ -48,7 +70,8 @@
     <!-- <script src="crearElementos.js"></script> -->
     <!-- <script src="clasesId.js"></script> -->
     <!-- <script src="ubicarElementos.js"></script> -->
-    <script src="reemplazarElinar.js"></script>
+    <!-- <script src="reemplazarElinar.js"></script> -->
+    <script src="añadirEliinarEventos.js"></script>
 
 </body>
 </html>
