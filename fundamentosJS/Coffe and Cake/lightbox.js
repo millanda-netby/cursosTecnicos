@@ -4,7 +4,8 @@
 var propLightbox = {
 
 	imgContainer: document.getElementsByClassName('lightbox'),
-	imagen: null
+	imagen: null,
+	imagenSrc: null
 
 }
 
@@ -25,7 +26,16 @@ var metLightbox = {
 		propLightbox.imagen = this;
 		metLightbox.lightbox(propLightbox.imagen);
 
+	},
+
+
+	lightbox: function(imagen){
+
+		propLightbox.imagenSrc = window.getComputedStyle(imagen, null).backgroundImage.slice(5, -2);
+		console.log(propLightbox.imagenSrc);
+
 	}
+
 
 }
 
