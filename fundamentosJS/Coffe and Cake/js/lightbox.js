@@ -1,4 +1,6 @@
-// Objeto con las Propiedades del efecto Lightbox
+(function() {
+
+  // Objeto con las Propiedades del efecto Lightbox
 var propLightbox = {
   imgContainer: document.getElementsByClassName("lightbox"),
   imagen: null,
@@ -80,3 +82,7 @@ var metLightbox = {
 };
 
 metLightbox.inicio();
+
+
+}());
+
