@@ -18,6 +18,9 @@ var metParallax = {
 
 	scrollParallax: function () {
 		
+		propParallax.recorrido = window.pageYOffset;
+		propParallax.limite = propParallax.seccion.offsetTop + propParallax.seccion.offsetHeight;
+
 	}
 	
 }
