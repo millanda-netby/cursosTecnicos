@@ -1,3 +1,4 @@
+(function(){
 
 // Objeto con propiedades de formulario
 var propFormulario = {
@@ -42,12 +43,24 @@ var metFormulario = {
 			if ( propFormulario.elementos[i].value == '' ) {
 				e.preventDefault();
 
-				propFormulario.error = document.createElement('p');
-				propFormulario.textoError = document.createTextNode('Por favor llena el campo con tu ' + propFormulario.elementos[i].name);
-				propFormulario.error.appendChild(propFormulario.textoError);
-				propFormulario.error.className = 'error';
+				if (propFormulario.elementos[i].parentElement.children.length < 3) {
 
-				propFormulario.elementos[i].parentElement.appendChild(propFormulario.error);
+					propFormulario.error = document.createElement('p');
+					propFormulario.textoError = document.createTextNode('Por favor llena el campo con tu ' + propFormulario.elementos[i].name);
+					propFormulario.error.appendChild(propFormulario.textoError);
+					propFormulario.error.className = 'error';
+
+					propFormulario.elementos[i].parentElement.appendChild(propFormulario.error);
+
+				}
+				
+			} else{
+
+				if (propFormulario.elementos[i].parentElement.children.length >= 3) {
+					propFormulario.error = propFormulario.elementos[i].parentElement.getElementsByTagName('p')[0];
+					propFormulario.elementos[i].parentElement.removeChild(propFormulario.error);
+				}
+
 			}
 
 		}
@@ -56,3 +69,5 @@ var metFormulario = {
 }
 
 metFormulario.inicio();
+	
+}())
