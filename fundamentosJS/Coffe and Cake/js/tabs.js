@@ -1,3 +1,4 @@
+(function(){
 
 // Objeto con propiedades de Tab
 var propTabs = {
@@ -6,7 +7,8 @@ var propTabs = {
 	primer_contenido: document.getElementById('contenido_menu').firstElementChild,
 	enlaces_encabezado: document.querySelectorAll('#encabezado_menu li a'),
 	li_encabezado: document.querySelectorAll('#encabezado_menu li'),
-	divs_contenido: document.querySelectorAll('#contenido_menu > div')
+	divs_contenido: document.querySelectorAll('#contenido_menu > div'),
+	contenido_activo: null
 
 }
 
@@ -32,8 +34,19 @@ var metTabs = {
 		for (var i = 0; i < propTabs.divs_contenido.length; i++) {
 			propTabs.divs_contenido[i].className = '';
 		}
+
+		this.parentElement.className = 'active';
+		propTabs.contenido_activo = this.getAttribute('href');
+		document.querySelector(propTabs.contenido_activo).className = 'active';
+		document.querySelector(propTabs.contenido_activo).style.opacity = 0;
+		setTimeout(function(){
+			document.querySelector(propTabs.contenido_activo).style.opacity = 1;
+		}, 100);
 	}
 
 }
 
 metTabs.inicio();
+	
+}())
+
